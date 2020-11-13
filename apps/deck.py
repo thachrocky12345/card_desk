@@ -1,3 +1,6 @@
+import utils.http_session
+import utils.transport
+import utils.session
 from config import Color, NUMBER_VALUE_FOR_EACH_COLOR
 from cards import Card
 import random
